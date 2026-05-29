@@ -5,7 +5,7 @@ root = Tk()
 
 def get_weather():
     city = cityField.get()
-    key = "b17b85aba82afa2a4ff3d415766fa9fb"
+    key = "key"
     url = "http://api.openweathermap.org/data/2.5/weather"
     params = {"APPID": key, "q": city, "units": "metric"}
     result = requests.get(url, params=params)
